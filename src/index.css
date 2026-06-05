@@ -1,0 +1,258 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at top, #1f2937 0%, #111827 55%);
+  color: #f9fafb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.app-shell {
+  width: min(100%, 840px);
+  margin: 0 auto;
+}
+
+.page {
+  padding: 32px;
+  border-radius: 28px;
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.35);
+}
+
+.hero {
+  display: grid;
+  gap: 18px;
+}
+
+.hero h1,
+.quiz-header h2,
+.result-header h2 {
+  margin: 0;
+  font-size: clamp(2rem, 2.5vw, 3rem);
+}
+
+.hero p,
+.quiz-header p,
+.result-details p,
+.profession-summary span,
+.quiz-subtitle,
+.quiz-description {
+  margin: 0;
+  line-height: 1.75;
+  color: #cbd5e1;
+}
+
+.profession-summary {
+  padding: 18px 20px;
+  display: grid;
+  gap: 10px;
+  border-radius: 18px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.profession-summary ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.profession-summary li {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.15);
+  color: #e0e7ff;
+  font-weight: 600;
+}
+
+.quiz-subtitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.quiz-description {
+  margin-top: 10px;
+  color: #94a3b8;
+}
+
+.page {
+  padding: 34px;
+  border-radius: 30px;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(15, 23, 42, 0.92));
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 28px 90px rgba(11, 20, 40, 0.28);
+}
+
+.quiz-header,
+.result-header {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.questions-list {
+  display: grid;
+  gap: 22px;
+}
+
+.question-item {
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.question-text {
+  margin: 0;
+  font-size: 1rem;
+  color: #e2e8f0;
+}
+
+select {
+  width: 100%;
+  max-width: 100%;
+  appearance: none;
+  padding: 16px 18px;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.98);
+  color: #f8fafc;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+select:focus {
+  outline: none;
+  border-color: rgba(99, 102, 241, 0.7);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+.primary-button {
+  width: 100%;
+  margin-top: 28px;
+  padding: 18px 24px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  color: #fff;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 40px rgba(99, 102, 241, 0.3);
+}
+
+.link-button {
+  align-self: center;
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.secondary-button {
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: rgba(148, 163, 184, 0.12);
+  color: #f8fafc;
+  margin-right: 12px;
+}
+
+@media (max-width: 620px) {
+  .page {
+    padding: 24px;
+  }
+
+  .quiz-header,
+  .result-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.question-item {
+  display: grid;
+  gap: 12px;
+}
+
+.question-text {
+  margin: 0;
+  font-size: 1rem;
+  color: #e2e8f0;
+}
+
+select {
+  width: 100%;
+  max-width: 100%;
+  appearance: none;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(15, 23, 42, 0.95);
+  color: #f8fafc;
+}
+
+.result-page {
+  display: grid;
+  gap: 24px;
+}
+
+.profession-title {
+  margin: 10px 0 0;
+  font-size: 2.2rem;
+  color: #a78bfa;
+}
+
+.result-details {
+  padding: 22px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 620px) {
+  .page {
+    padding: 24px;
+  }
+
+  .quiz-header,
+  .result-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
